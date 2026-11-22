@@ -1,11 +1,11 @@
 {
   "equipo": "Plus-02",
   "estado": "ACTIVO",
-  "lastUpdate": "2026-11-22T17:01:07.1925762Z",
+  "lastUpdate": "2026-11-22T17:01:47.6268625Z",
   "pad": "PAD C11",
   "pozos": [
     {
-      "comentarios": "Perfora con bha Estrella",
+      "comentarios": "Perfora con Bha direccional Estrella, se realizo calibre.Cementa off line.Seccion AB colocada sin brida  2 1/16. Tope de collar 601,46 m.",
       "estado": "ACTIVO",
       "fases": [
         {
@@ -186,7 +186,7 @@
           "fit": "0",
           "masp": "0",
           "mw": "0",
-          "profundidad": "0",
+          "profundidad": "627",
           "zapato": "0"
         },
         {
