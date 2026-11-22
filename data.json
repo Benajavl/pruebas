@@ -1,11 +1,11 @@
 {
   "equipo": "Plus-02",
   "estado": "ACTIVO",
-  "lastUpdate": "2026-11-22T16:58:55.8085978Z",
+  "lastUpdate": "2026-11-22T17:01:07.1925762Z",
   "pad": "PAD C11",
   "pozos": [
     {
-      "comentarios": "Sin comentario",
+      "comentarios": "Perfora con bha Estrella",
       "estado": "ACTIVO",
       "fases": [
         {
@@ -15,7 +15,7 @@
           "masp": "0",
           "mw": "0",
           "profundidad": "619",
-          "zapato": "0"
+          "zapato": "613.27"
         },
         {
           "comentario": "Sin comentario",
