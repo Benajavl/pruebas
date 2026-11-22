@@ -1,7 +1,7 @@
 {
   "equipo": "Plus-02",
   "estado": "ACTIVO",
-  "lastUpdate": "2026-11-22T17:02:29.2764162Z",
+  "lastUpdate": "2026-11-22T17:03:18.7883122Z",
   "pad": "PAD C11",
   "pozos": [
     {
@@ -181,7 +181,7 @@
       "estado": "ACTIVO",
       "fases": [
         {
-          "comentario": "Sin comentario",
+          "comentario": "Perfora guia con Bha direccional Estrella, se realizo calibre.",
           "fase": "GUIA",
           "fit": "0",
           "masp": "0",
