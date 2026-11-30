@@ -1,7 +1,7 @@
 {
   "equipo": "Plus-02",
   "estado": "ACTIVO",
-  "lastUpdate": "2026-11-30T13:08:55.7488390Z",
+  "lastUpdate": "2026-11-30T13:09:51.7869710Z",
   "pad": "PAD C11",
   "pozos": [
     {
@@ -177,7 +177,7 @@
       "tipo": "CO"
     },
     {
-      "comentarios": "Se realizo perfil cbl. Se hizo maniobra calibre.Cemento off line",
+      "comentarios": "Sin comentario",
       "estado": "ACTIVO",
       "fases": [
         {
