@@ -1,11 +1,11 @@
 {
   "equipo": "Plus-02",
   "estado": "ACTIVO",
-  "lastUpdate": "2026-11-30T13:12:04.3056398Z",
+  "lastUpdate": "2026-11-30T13:30:55.8619757Z",
   "pad": "PAD C11",
   "pozos": [
     {
-      "comentarios": "Perfora con Bha direccional Estrella, se realizo calibre.Cementa off line.Seccion AB colocada sin brida  2 1/16. Tope de collar 601,46 m.",
+      "comentarios": "Perfora con Bha direccional Estrella, se realizo calibre.Cementa off line.Seccion AB colocada sin brida  2 1/16. Tope de collar 601,46 m.Se realiza perfil guia.",
       "estado": "ACTIVO",
       "fases": [
         {
